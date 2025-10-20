@@ -1,0 +1,13 @@
+{% extends 'nav.html' %}
+
+{% block nav %}
+    <h1 class="text-center text-danger mt-5 mb-5">Update Profile</h1>
+    <form action="" method="post">
+        {% csrf_token %}
+        <table class="table">
+            {{form.as_table}}
+        </table>
+        <button class="btn btn-success">Update</button>
+    </form>
+
+{% endblock nav %}
